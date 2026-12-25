@@ -1,0 +1,242 @@
+[
+	{
+		"n": 5,
+		"slug": "005-scale-and-measuring-distances",
+		"title": {
+			"en": "Scale and measuring distances",
+			"ua": "Масштаб і вимірювання відстаней"
+		}
+	},
+	{
+		"n": 7,
+		"slug": "007-azimuth-and-directions",
+		"title": {
+			"en": "Azimuth and directions",
+			"ua": "Азимут і сторони горизонту"
+		}
+	},
+	{
+		"n": 9,
+		"slug": "009-geographic-coordinates",
+		"title": {
+			"en": "Geographic coordinates",
+			"ua": "Географічні координати"
+		}
+	},
+	{
+		"n": 17,
+		"slug": "017-rotation-and-revolution-of-the-earth",
+		"title": {
+			"en": "Rotation and revolution of the Earth",
+			"ua": "Рух Землі навколо осі та навколо Сонця"
+		}
+	},
+	{
+		"n": 19,
+		"slug": "019-solar-and-zone-time",
+		"title": {
+			"en": "Solar and zone time",
+			"ua": "Місцевий і поясний час"
+		}
+	},
+	{
+		"n": 20,
+		"slug": "020-height-of-the-sun-at-noon",
+		"title": {
+			"en": "Height of the Sun at noon",
+			"ua": "Висота Сонця над горизонтом опівдні"
+		}
+	},
+	{
+		"n": 26,
+		"slug": "026-lithospheric-plates-earthquakes-and-volcanoes",
+		"title": {
+			"en": "Lithospheric plates, earthquakes and volcanoes",
+			"ua": "Літосферні плити, землетруси та вулкани"
+		}
+	},
+	{
+		"n": 28,
+		"slug": "028-rocks-and-minerals",
+		"title": {
+			"en": "Rocks and minerals",
+			"ua": "Гірські породи та мінерали"
+		}
+	},
+	{
+		"n": 37,
+		"slug": "037-temperature-and-pressure-with-height",
+		"title": {
+			"en": "Temperature and pressure with height",
+			"ua": "Зміна температури й тиску з висотою"
+		}
+	},
+	{
+		"n": 39,
+		"slug": "039-air-pressure-and-wind",
+		"title": {
+			"en": "Air pressure and wind",
+			"ua": "Атмосферний тиск і вітер"
+		}
+	},
+	{
+		"n": 47,
+		"slug": "047-the-world-ocean-and-the-movement-of-its-water",
+		"title": {
+			"en": "The World Ocean and the movement of its water",
+			"ua": "Світовий океан і рух води в ньому"
+		}
+	},
+	{
+		"n": 50,
+		"slug": "050-a-river-and-its-basin",
+		"title": {
+			"en": "A river and its basin",
+			"ua": "Річка та її басейн"
+		}
+	},
+	{
+		"n": 63,
+		"slug": "063-natural-zones-and-altitudinal-belts",
+		"title": {
+			"en": "Natural zones and altitudinal belts",
+			"ua": "Природні зони та вертикальна поясність"
+		}
+	},
+	{
+		"n": 67,
+		"slug": "067-africa-nature",
+		"title": {
+			"en": "Africa: nature",
+			"ua": "Африка: природа материка"
+		}
+	},
+	{
+		"n": 75,
+		"slug": "075-antarctica",
+		"title": {
+			"en": "Antarctica",
+			"ua": "Антарктида"
+		}
+	},
+	{
+		"n": 81,
+		"slug": "081-eurasia-nature",
+		"title": {
+			"en": "Eurasia: nature",
+			"ua": "Євразія: природа материка"
+		}
+	},
+	{
+		"n": 91,
+		"slug": "091-location-and-borders-of-ukraine",
+		"title": {
+			"en": "Location and borders of Ukraine",
+			"ua": "Географічне положення та кордони України"
+		}
+	},
+	{
+		"n": 93,
+		"slug": "093-administrative-division-of-ukraine",
+		"title": {
+			"en": "Administrative division of Ukraine",
+			"ua": "Адміністративно-територіальний устрій України"
+		}
+	},
+	{
+		"n": 97,
+		"slug": "097-tectonics-and-relief-of-ukraine",
+		"title": {
+			"en": "Tectonics and relief of Ukraine",
+			"ua": "Тектонічна будова та рельєф України"
+		}
+	},
+	{
+		"n": 103,
+		"slug": "103-climate-of-ukraine",
+		"title": {
+			"en": "Climate of Ukraine",
+			"ua": "Клімат України"
+		}
+	},
+	{
+		"n": 108,
+		"slug": "108-rivers-of-ukraine",
+		"title": {
+			"en": "Rivers of Ukraine",
+			"ua": "Річки України"
+		}
+	},
+	{
+		"n": 117,
+		"slug": "117-natural-zones-of-ukraine",
+		"title": {
+			"en": "Natural zones of Ukraine",
+			"ua": "Природні зони України"
+		}
+	},
+	{
+		"n": 126,
+		"slug": "126-population-size-and-natural-change",
+		"title": {
+			"en": "Population size and natural change",
+			"ua": "Кількість населення та його природний рух"
+		}
+	},
+	{
+		"n": 129,
+		"slug": "129-migration",
+		"title": {
+			"en": "Migration",
+			"ua": "Міграції населення"
+		}
+	},
+	{
+		"n": 131,
+		"slug": "131-population-density-and-urbanisation",
+		"title": {
+			"en": "Population density and urbanisation",
+			"ua": "Густота населення та урбанізація"
+		}
+	},
+	{
+		"n": 138,
+		"slug": "138-economic-sectors-and-development-indicators",
+		"title": {
+			"en": "Economic sectors and development indicators",
+			"ua": "Секторальна структура економіки та показники розвитку"
+		}
+	},
+	{
+		"n": 144,
+		"slug": "144-agriculture-factors-and-specialisation",
+		"title": {
+			"en": "Agriculture: factors and specialisation",
+			"ua": "Сільське господарство: чинники та спеціалізація"
+		}
+	},
+	{
+		"n": 151,
+		"slug": "151-electric-power-industry",
+		"title": {
+			"en": "Electric power industry",
+			"ua": "Електроенергетика"
+		}
+	},
+	{
+		"n": 165,
+		"slug": "165-world-regions-and-the-political-map",
+		"title": {
+			"en": "World regions and the political map",
+			"ua": "Регіони світу та політична карта"
+		}
+	},
+	{
+		"n": 185,
+		"slug": "185-global-problems-and-sustainable-development",
+		"title": {
+			"en": "Global problems and sustainable development",
+			"ua": "Глобальні проблеми людства та сталий розвиток"
+		}
+	}
+]

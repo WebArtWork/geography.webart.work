@@ -1,0 +1,52 @@
+{
+	"n": 20,
+	"slug": "020-height-of-the-sun-at-noon",
+	"title": {
+		"en": "Height of the Sun at noon",
+		"ua": "Висота Сонця над горизонтом опівдні"
+	},
+	"short": {
+		"en": "The height of the Sun is the angle between the horizon and the direction to the Sun. At noon it is the greatest of the day. It depends on the latitude of the place and on the date. On the equinoxes it equals 90° minus the latitude. For example, in Kyiv (about 50.5° N) on March 21 the noon Sun stands at about 39.5°, much higher in June and much lower in December.",
+		"ua": "Висотою Сонця називають кут між горизонтом і напрямком на Сонце. Опівдні вона найбільша за день. Вона залежить від широти місця та від дати. У дні рівнодень висота дорівнює 90° мінус широта. Наприклад, у Києві (близько 50,5° пн. ш.) 21 березня полуденне Сонце стоїть приблизно на 39,5°, у червні значно вище, а в грудні значно нижче."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "The higher the Sun, the steeper its rays fall and the more heat each square meter of the surface receives. So the height of the Sun helps explain the change of seasons and why the south is warmer than the north. It also works the other way round: by measuring the Sun at noon, sailors and travelers found their latitude.",
+			"rules": "The Earth’s axis is tilted and keeps its direction while the planet moves around the Sun. So the latitude where the noon Sun is exactly overhead (at the zenith) changes during the year. On the equinoxes it is the equator, on about June 22 the Northern Tropic (about 23.5° N), on about December 22 the Southern Tropic (about 23.5° S). The farther you are from that latitude, the lower the noon Sun. At noon in the Northern Hemisphere north of the tropic the Sun is seen in the south, and shadows point north.",
+			"method": "Zenith: the point of the sky straight overhead, 90° above the horizon. Equinoxes: about March 21 and September 23. Solstices: about June 22 and December 22. Formulas for the Northern Hemisphere north of the tropic: equinox h = 90° - φ; June h = 90° - φ + 23.5°; December h = 90° - φ - 23.5°. Here h is the height of the Sun and φ is the latitude. Some textbooks use 23°26′ or 23°27′ instead of 23.5°. In the Southern Hemisphere outside the tropics, June and December swap places.",
+			"example": "First read the date and the hemisphere. Then choose the formula: add 23.5° if it is summer in that hemisphere, subtract 23.5° if it is winter, change nothing on an equinox. For the reverse task find the latitude: equinox φ = 90° - h; summer φ = 90° - h + 23.5°; winter φ = 90° - h - 23.5°. Finally, check the answer: substitute the latitude back into the first formula. It also helps to remember that on one meridian the difference between the noon heights of two places equals the difference of their latitudes, if both lie on the same side of the latitude where the Sun is overhead. For example, 1° farther from that latitude the Sun stands 1° lower.",
+			"mistakes": "Problem 1: find the noon height of the Sun at 50° N on June 22. Height = 90° minus latitude plus 23.5°: h = 90° - 50° + 23.5° = 63.5°. Problem 2: on December 22 the noon Sun is 20° high in a town of the Northern Hemisphere. Find its latitude. Latitude = 90° minus height minus 23.5°: φ = 90° - 20° - 23.5° = 46.5° N. Check: 90° - 46.5° - 23.5° = 20°. On an equinox the task is even shorter: at the same latitude of 50° the height is 90° - 50° = 40°. Try it: on March 21 the Sun is 38° high in the Northern Hemisphere. What is the latitude? (Answer: 52° N.)",
+			"practice": "Noon here means solar noon, when the Sun is highest, which usually differs from 12:00 on a clock. Between the tropics, if the formula gives more than 90°, subtract the result from 180°: the Sun is then seen on the other side of the sky. Beyond the Arctic Circle a result below zero in winter means polar night. Common mistakes: confusing the signs in June and December; forgetting that seasons are opposite in the Southern Hemisphere; adding minutes as if a degree had 100 of them.",
+			"related": "Rotation and revolution of the Earth (#17); Geographic coordinates (#9); Solar and zone time (#19)"
+		},
+		"ua": {
+			"idea": "Що вище Сонце, то крутіше падають його промені й то більше тепла отримує кожен квадратний метр поверхні. Тому висота Сонця допомагає пояснити зміну пір року та те, чому на півдні тепліше, ніж на півночі. Працює це і в зворотний бік: вимірявши висоту полуденного Сонця, моряки й мандрівники визначали свою широту.",
+			"rules": "Земна вісь нахилена й зберігає свій напрямок, поки планета рухається навколо Сонця. Тому широта, на якій полуденне Сонце стоїть просто над головою (у зеніті), протягом року змінюється. У дні рівнодень це екватор, близько 22 червня Північний тропік (близько 23,5° пн. ш.), близько 22 грудня Південний тропік (близько 23,5° пд. ш.). Що далі ви від цієї широти, то нижче опівдні Сонце. Опівдні Сонце в Північній півкулі за межами тропіка видно на півдні, і тіні тоді спрямовані на північ.",
+			"method": "Зеніт: точка неба просто над головою, 90° над горизонтом. Рівнодення: близько 21 березня та 23 вересня. Сонцестояння: близько 22 червня та 22 грудня. Формули для Північної півкулі на північ від тропіка: рівнодення h = 90° - φ; червень h = 90° - φ + 23,5°; грудень h = 90° - φ - 23,5°. Тут h означає висоту Сонця, а φ широту. У деяких підручниках замість 23,5° беруть 23°26′ або 23°27′. У Південній півкулі за межами тропіків червень і грудень міняються місцями.",
+			"example": "Спочатку з’ясуйте дату та півкулю. Потім виберіть формулу: додайте 23,5°, якщо в цій півкулі літо, відніміть 23,5°, якщо зима, а в дні рівнодень нічого не змінюйте. У зворотній задачі шукають широту: рівнодення φ = 90° - h; літо φ = 90° - h + 23,5°; зима φ = 90° - h - 23,5°. Насамкінець перевірте відповідь: підставте знайдену широту в першу формулу. Корисно також пам’ятати, що на одному меридіані різниця полуденних висот двох пунктів дорівнює різниці їхніх широт, якщо обидва лежать по один бік від широти, де Сонце в зеніті. Наприклад, на 1° далі від цієї широти Сонце стоїть на 1° нижче.",
+			"mistakes": "Задача 1: визначте полуденну висоту Сонця на 50° пн. ш. 22 червня. Висота дорівнює 90° мінус широта плюс 23,5°: h = 90° - 50° + 23,5° = 63,5°. Задача 2: 22 грудня опівдні Сонце в місті Північної півкулі стоїть на висоті 20°. Визначте його широту. Широта дорівнює 90° мінус висота мінус 23,5°: φ = 90° - 20° - 23,5° = 46,5° пн. ш. Перевірка: 90° - 46,5° - 23,5° = 20°. Якщо потрібен день рівнодення, задача ще коротша: на тій самій широті 50° висота становить 90° - 50° = 40°. Спробуйте самі: 21 березня висота Сонця в Північній півкулі 38°. Яка це широта? (Відповідь: 52° пн. ш.)",
+			"practice": "Полудень тут означає сонячний полудень, коли Сонце найвище, і він зазвичай не збігається з 12:00 на годиннику. Між тропіками, якщо формула дає понад 90°, відніміть результат від 180°: Сонце тоді видно з протилежного боку неба. За полярним колом від’ємний результат узимку означає полярну ніч. Типові помилки: плутати знаки для червня та грудня; забувати, що в Південній півкулі пори року протилежні; додавати мінути так, ніби в градусі їх 100.",
+			"related": "Рух Землі навколо осі та навколо Сонця (#17); Географічні координати (#9); Місцевий і поясний час (#19)"
+		}
+	}
+}

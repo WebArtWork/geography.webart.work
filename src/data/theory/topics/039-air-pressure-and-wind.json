@@ -1,0 +1,52 @@
+{
+	"n": 39,
+	"slug": "039-air-pressure-and-wind",
+	"title": {
+		"en": "Air pressure and wind",
+		"ua": "Атмосферний тиск і вітер"
+	},
+	"short": {
+		"en": "Wind is the movement of air from an area of higher pressure to an area of lower pressure. The greater the difference of pressure over the same distance, the stronger the wind. Pressure differs mainly because the surface is heated unequally. For example, by day a sea breeze blows from the cool sea to the warm land. The wind is named after the side it comes from.",
+		"ua": "Вітром називають рух повітря з області вищого тиску в область нижчого. Що більша різниця тиску на тій самій відстані, то сильніший вітер. Тиск відрізняється переважно через неоднакове нагрівання поверхні. Наприклад, удень морський бриз дме з прохолодного моря на теплий суходіл. Сам вітер називають за тим боком горизонту, звідки він дме."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Wind carries heat and moisture, so it affects the weather and climate of a place. It matters for farming, shipping, aviation and wind power plants. Sailors long used the steady trade winds to cross oceans. Knowing wind direction helps to understand a weather forecast and where the wind will carry smoke or dust.",
+			"rules": "Warm air is lighter and rises, so low pressure forms near the surface. Cold air is heavier and sinks, so high pressure forms. Air flows from high pressure to low. Because the Earth rotates, winds are deflected: to the right in the Northern Hemisphere and to the left in the Southern Hemisphere. This is called the Coriolis effect. On weather charts, points of equal pressure are joined by lines called isobars. Where they are close together, pressure changes sharply and the wind is strong. When pressure is equal, there is no wind: it is calm.",
+			"method": "Pressure belts: low near the equator and about 60-65° latitude, high about 30° and near the poles. Trade winds blow from 30° toward the equator: from the northeast in the Northern Hemisphere and from the southeast in the Southern. Westerlies blow in temperate latitudes from the west. Polar winds blow from the poles with an easterly shift. Monsoons change direction with the season: in summer from the ocean, in winter from the land. A breeze changes direction by day and night. The wind is named after the side it blows from. A weather vane shows direction, an anemometer measures speed. Speed is measured in meters per second, and wind force is rated from 0 to 12 on the Beaufort scale. A wind rose is built from observations: it shows how often winds blow from different directions. Monsoons are most distinct in South and East Asia.",
+			"example": "First find where the pressure is higher: the wind blows from there. In tasks about land and water remember that land heats and cools faster than water. By day land is warmer, pressure over it is lower, and the wind blows from the sea. At night the direction is opposite. The same logic works for monsoons, but over a whole season. For global winds find the two pressure belts and then deflect the air by the Coriolis effect. In the answer give the reason too: where it is warmer, where the pressure is lower and where the air comes from.",
+			"mistakes": "Task: at point A the pressure is 762 mm Hg, at point B 748 mm Hg; B is east of A. From which side does the wind blow? Solution: air goes from higher pressure to lower, from A to B, that is, from west to east. Wind is named after the side it comes from, so it is a westerly wind (the Earth’s rotation is not considered). If B lay north of A, it would be a south wind. Try it: which breeze blows at night, and where to? (Answer: the land breeze, from the land to the sea.)",
+			"practice": "Mountains, valleys and large water bodies change local winds, so the general pattern is not always seen. Pressure belts also shift with the seasons. Common mistakes: saying that wind blows from low pressure to high; naming the wind after where it goes; confusing day and night breezes; saying that monsoons change direction every day; forgetting that the deflection is opposite in the two hemispheres. The strength of the wind depends not on the pressure itself but on the difference of pressure over a distance.",
+			"related": "Temperature and pressure with height (#37); The World Ocean and the movement of its water (#47); Climate of Ukraine (#103)"
+		},
+		"ua": {
+			"idea": "Вітер переносить тепло та вологу, тому впливає на погоду й клімат місцевості. Він важливий для сільського господарства, судноплавства, авіації та вітроелектростанцій. Моряки здавна використовували сталі пасати, щоб перетинати океани. Уміння читати напрямок вітру допомагає зрозуміти прогноз погоди та те, куди вітер понесе дим чи пил.",
+			"rules": "Тепле повітря легше й піднімається, тому біля поверхні утворюється низький тиск. Холодне важче й опускається, тому виникає високий тиск. Повітря тече від високого тиску до низького. Через обертання Землі вітри відхиляються: у Північній півкулі праворуч, а в Південній ліворуч. Це називають ефектом Коріоліса. На картах точки з однаковим тиском з’єднують лініями, які називають ізобарами. Де вони проходять густо, тиск змінюється різко і вітер сильний. Коли тиск однаковий, вітру немає: настає штиль.",
+			"method": "Пояси тиску: низький біля екватора й близько 60-65° широти, високий близько 30° та біля полюсів. Пасати дмуть від 30° до екватора: з північного сходу в Північній півкулі та з південного сходу в Південній. Західні вітри дмуть у помірних широтах із заходу. Полярні вітри дмуть від полюсів зі східним відхиленням. Мусони змінюють напрямок за сезоном: улітку з океану, взимку із суходолу. Бриз змінює напрямок удень і вночі. Вітер називають за тим боком, звідки він дме. Напрямок показує флюгер, швидкість вимірює анемометр. Швидкість вимірюють у метрах за секунду, а силу вітру оцінюють у балах за шкалою Бофорта від 0 до 12. Розу вітрів будують за спостереженнями: вона показує, як часто дмуть вітри різних напрямків. Мусони найвиразніші в Південній і Східній Азії.",
+			"example": "Спочатку знайдіть, де тиск вищий: звідти дме вітер. У задачах про суходіл і воду пам’ятайте, що суходіл нагрівається й охолоджується швидше, ніж вода. Удень суходіл тепліший, тиск над ним нижчий, і вітер дме з моря. Уночі напрямок протилежний. Та сама логіка пояснює мусони, але протягом цілого сезону. Для глобальних вітрів знайдіть два пояси тиску, а потім відхиліть потік за ефектом Коріоліса. У відповіді назвіть і причину: де тепліше, де тиск нижчий і звідки рухається повітря.",
+			"mistakes": "Завдання: у пункті А тиск 762 мм рт. ст., у пункті Б 748 мм рт. ст.; Б лежить на схід від А. З якого боку дме вітер? Розв’язання: повітря рухається від вищого тиску до нижчого, від А до Б, тобто із заходу на схід. Вітер називають за боком, звідки він прийшов, тому це західний вітер (обертання Землі не враховуємо). Якби Б лежав на північ від А, вітер був би південним. Спробуйте самі: який бриз дме вночі та куди? (Відповідь: береговий, із суходолу на море.)",
+			"practice": "Гори, долини та великі водойми змінюють місцеві вітри, тому загальну схему видно не завжди. Пояси тиску також зміщуються за сезонами. Типові помилки: казати, що вітер дме від низького тиску до високого; називати вітер за тим, куди він дме; плутати денний і нічний бризи; вважати, що мусони змінюють напрямок щодоби; забувати, що відхилення в півкулях протилежне. Сила вітру залежить не від самого тиску, а від різниці тисків на певній відстані.",
+			"related": "Зміна температури й тиску з висотою (#37); Світовий океан і рух води в ньому (#47); Клімат України (#103)"
+		}
+	}
+}

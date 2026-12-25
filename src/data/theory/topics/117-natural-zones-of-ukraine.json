@@ -1,0 +1,52 @@
+{
+	"n": 117,
+	"slug": "117-natural-zones-of-ukraine",
+	"title": {
+		"en": "Natural zones of Ukraine",
+		"ua": "Природні зони України"
+	},
+	"short": {
+		"en": "On the plains of Ukraine natural zones replace one another mostly from north to south: mixed forests, broad-leaved forests, forest-steppe and steppe. As you move southeast it gets warmer and drier, so the vegetation and soils change. For example, sod-podzolic soils are typical of Polissia, and chernozems of the forest-steppe and steppe. The Carpathians and the Crimean Mountains have their own mountain landscapes that change with height.",
+		"ua": "На рівнинах України природні зони змінюються переважно з півночі на південь: мішані ліси, широколисті ліси, лісостеп і степ. У напрямку на південний схід стає тепліше й сухіше, тому змінюються рослинність і ґрунти. Наприклад, для Полісся типові дерново-підзолисті ґрунти, а для лісостепу та степу чорноземи. Карпати та Кримські гори мають власні гірські ландшафти, що змінюються з висотою."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "The natural zone explains why pine forests grow in one region and wheat fields spread in another. It helps to predict soils, plants, animals and the problems of farming in a given area.",
+			"rules": "A natural zone is a large area with a similar climate, soils, vegetation and animal life. The main reason for the change of zones on the plains is the ratio of heat and moisture. Toward the south and southeast there is more heat and less precipitation, while evaporation grows. So forests give way first to a mix of forest and steppe and then to open grassland. In the mountains temperature falls with height, so belts replace one another from the foot to the top. People have greatly changed these landscapes: many forests were cut down and most of the steppe was plowed.",
+			"method": "The mixed forest zone (Polissia) lies in the north: pine, oak, birch and alder, many swamps, sod-podzolic and bog soils, excess moisture. The broad-leaved forest zone lies in the west: oak, hornbeam and beech, mostly gray forest soils. The forest-steppe takes about a third of the country: moisture is close to sufficient, groves of oak alternate with plowed former steppes; very fertile typical chernozems and gray forest soils. The steppe is the largest zone, about two fifths of the territory: feather grass and fescue grew there, now most of it is plowed; ordinary and southern chernozems, and dark chestnut and chestnut soils in the dry south. In the Carpathians oak and beech forests give way to fir and spruce forests, then to dwarf shrubs and mountain meadows called polonyny; brown mountain forest soils prevail. The tops of the Crimean Mountains, the yaila, have meadow and steppe plants, and the south coast has plants of the Mediterranean type. The steppe often suffers from droughts and hot dry winds, so farmers use irrigation, and shelter belts of trees protect fields from wind erosion.",
+			"example": "In a task find a clue: a soil, a plant or the moisture. Sod-podzolic soil and swamps point to mixed forests; gray forest soils to broad-leaved forests or forest-steppe; typical chernozem to forest-steppe; chestnut soil and feather grass to the dry steppe. Then check that the clues agree: the further south, the drier the air and the fewer the trees. When you compare two zones, name the same features for each: heat and moisture, soils, natural vegetation and the main problem for farming.",
+			"mistakes": "Task: a region has a flat surface, little precipitation, dark chestnut soils and patches of solonetz. Which zone is it? Solution: chestnut soils form where moisture is short and grass is sparse. Solonetzes, soils rich in salts, also appear under dry conditions. Forests cannot grow there. Answer: the steppe, its southern dry part. Try it: in which zone are swamps and sod-podzolic soils common? (Answer: in the mixed forest zone, Polissia.)",
+			"practice": "Textbooks differ a little: some describe the broad-leaved forests as a separate zone, others together with neighboring ones, and the shares of area are approximate. Zone borders are gradual, not sharp lines. Natural vegetation survives only in places, especially in the steppe. Do not confuse the mountain meadows with the steppe zone, or the yaila with a polonyna: the first is in Crimea, the second in the Carpathians.",
+			"related": "Natural zones and altitudinal belts (#63); Climate of Ukraine (#103); Tectonics and relief of Ukraine (#97)"
+		},
+		"ua": {
+			"idea": "Природна зона пояснює, чому в одному краї ростуть соснові ліси, а в іншому простяглися пшеничні поля. Вона допомагає передбачити ґрунти, рослини, тварин і труднощі землеробства на певній території.",
+			"rules": "Природна зона є великою територією з подібними кліматом, ґрунтами, рослинністю та тваринним світом. Головна причина зміни зон на рівнинах полягає у співвідношенні тепла й вологи. На південь і південний схід тепла стає більше, опадів менше, а випаровуваність зростає. Тому ліси спершу поступаються поєднанню лісу та степу, а потім відкритим трав’яним просторам. У горах температура з висотою знижується, тому пояси змінюються від підніжжя до вершин. Люди дуже змінили ці ландшафти: багато лісів вирубано, а більшу частину степу розорано.",
+			"method": "Зона мішаних лісів (Полісся) лежить на півночі: сосна, дуб, береза й вільха, багато боліт, дерново-підзолисті та болотні ґрунти, надмірне зволоження. Зона широколистих лісів розташована на заході: дуб, граб і бук, переважають сірі лісові ґрунти. Лісостеп займає близько третини країни: зволоження близьке до достатнього, діброви чергуються з розораними колишніми степами; дуже родючі типові чорноземи та сірі лісові ґрунти. Степ є найбільшою зоною, близько двох п’ятих території: тут росли ковила й типчак, тепер більшість земель розорана; чорноземи звичайні та південні, а на сухому півдні темно-каштанові й каштанові ґрунти. У Карпатах дубові та букові ліси змінюються ялицевими та ялиновими, далі чагарниковим криволіссям і гірськими луками, які називають полонинами; переважають бурі гірсько-лісові ґрунти. Вершини Кримських гір, яйли, мають лучно-степову рослинність, а на Південному березі ростуть рослини середземноморського типу. У степу часто бувають посухи та суховії, тому землеробство потребує зрошення, а лісосмуги захищають поля від вітрової ерозії.",
+			"example": "У завданні знайдіть підказку: ґрунт, рослину або зволоження. Дерново-підзолисті ґрунти й болота вказують на мішані ліси; сірі лісові ґрунти на широколисті ліси або лісостеп; типовий чорнозем на лісостеп; каштановий ґрунт і ковила на сухий степ. Потім перевірте, чи підказки узгоджуються: що далі на південь, то сухіше й менше дерев. Порівнюючи дві зони, називайте для кожної ті самі ознаки: тепло й зволоження, ґрунти, природну рослинність і головну трудність для землеробства.",
+			"mistakes": "Завдання: територія має рівну поверхню, мало опадів, темно-каштанові ґрунти та ділянки солонців. Яка це зона? Розв’язання: каштанові ґрунти утворюються там, де бракує вологи, а трав’яний покрив розріджений. Солонці, тобто ґрунти з великим вмістом солей, також виникають у посушливих умовах. Ліси тут рости не можуть. Відповідь: степ, його південна суха частина. Спробуйте самі: у якій зоні поширені болота й дерново-підзолисті ґрунти? (Відповідь: у зоні мішаних лісів, на Поліссі.)",
+			"practice": "Підручники трохи різняться: одні описують широколисті ліси як окрему зону, інші разом із сусідніми, а частки площі є приблизними. Межі зон поступові, а не різкі лінії. Природна рослинність збереглася лише місцями, особливо мало її в степу. Не плутайте гірські луки зі степовою зоною, а яйлу з полониною: перша є в Криму, друга в Карпатах.",
+			"related": "Природні зони та вертикальна поясність (#63); Клімат України (#103); Тектонічна будова та рельєф України (#97)"
+		}
+	}
+}

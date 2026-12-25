@@ -1,0 +1,12 @@
+{
+	"n": 5,
+	"slug": "005-scale-and-measuring-distances",
+	"title": {
+		"en": "Scale and measuring distances",
+		"ua": "Масштаб і вимірювання відстаней"
+	},
+	"short": {
+		"en": "Scale shows how many times a distance on a plan or map is smaller than the same distance on the ground. The scale 1:100 000 means that 1 cm on the map stands for 100 000 cm on the ground, that is 1 km. So if two villages are 5 cm apart on such a map, the straight distance between them is 5 km. The smaller the number after the colon, the larger the scale and the more detail the map shows.",
+		"ua": "Масштаб показує, у скільки разів відстань на плані чи карті менша за таку саму відстань на місцевості. Масштаб 1:100 000 означає, що 1 см на карті відповідає 100 000 см на місцевості, тобто 1 км. Отже, якщо два села на такій карті розташовані за 5 см одне від одного, відстань між ними по прямій дорівнює 5 км. Що менше число після двокрапки, то більший масштаб і то докладніша карта."
+	}
+}

@@ -1,0 +1,224 @@
+{
+	"_id": "",
+	"logo": "/logo.svg",
+	"name": "Geography",
+	"title": "Geography | Learn it, practise it, prove it",
+	"description": "30 Geography theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+	"siteUrl": "https://geography.webart.work",
+	"image": "https://geography.webart.work/logo.svg",
+	"defaultSeo": {
+		"title": "Geography | Learn it, practise it, prove it",
+		"description": "30 Geography theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+		"image": "/seo/cover.jpg"
+	},
+	"pageSeo": {
+		"/": {
+			"title": "Geography | Learn it, practise it, prove it",
+			"description": "30 Geography theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory": {
+			"title": "Geography theories",
+			"description": "Explore all 30 Geography theories across 24 topics, short and detailed.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/print/short": {
+			"title": "Print short Geography theories",
+			"robots": "noindex, nofollow"
+		},
+		"/theory/print/full": {
+			"title": "Print full Geography theories",
+			"robots": "noindex, nofollow"
+		},
+		"/practice": {
+			"title": "Geography practice",
+			"description": "Geography questions on every lesson, checked instantly, with a rating that follows your progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/climb": {
+			"title": "Geography climb",
+			"description": "Geography questions matched to your rank: answer one and you climb, miss one and you drop.",
+			"image": "/seo/cover.jpg"
+		},
+		"/world": {
+			"title": "Geography World",
+			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
+			"image": "/seo/cover.jpg"
+		},
+		"/privacy": {
+			"title": "Privacy policy",
+			"description": "How Geography handles account information and study progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/support": {
+			"title": "Support",
+			"description": "Contact the Geography learning platform team.",
+			"image": "/seo/cover.jpg"
+		},
+		"/licenses": {
+			"title": "Licenses and credits",
+			"description": "Software licenses and credits for Geography.",
+			"image": "/seo/cover.jpg"
+		},
+		"/sign-in": {
+			"title": "Sign in",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/profile": {
+			"title": "Your Geography profile",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/005-scale-and-measuring-distances": {
+			"title": "Scale and measuring distances",
+			"description": "Scale shows how many times a distance on a plan or map is smaller than the same distance on the ground. The scale 1:100 000 means that 1 cm on the map stands for 100 000 cm on the ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/007-azimuth-and-directions": {
+			"title": "Azimuth and directions",
+			"description": "The four main directions are north, east, south and west. To give a direction precisely, we use the azimuth: the angle between the direction to the north and the direction to an ob",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/009-geographic-coordinates": {
+			"title": "Geographic coordinates",
+			"description": "Geographic coordinates are the latitude and longitude of a point. Latitude shows how far in degrees a point is north or south of the equator, from 0° to 90°. Longitude shows how fa",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/017-rotation-and-revolution-of-the-earth": {
+			"title": "Rotation and revolution of the Earth",
+			"description": "The Earth rotates around its axis from west to east once in about 24 hours, and this brings the change of day and night. It also revolves around the Sun in about 365 days and 6 hou",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/019-solar-and-zone-time": {
+			"title": "Solar and zone time",
+			"description": "Local solar time is set by the Sun and is the same only along one meridian: each degree of longitude gives a difference of 4 minutes, and the east is ahead. To avoid thousands of d",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/020-height-of-the-sun-at-noon": {
+			"title": "Height of the Sun at noon",
+			"description": "The height of the Sun is the angle between the horizon and the direction to the Sun. At noon it is the greatest of the day. It depends on the latitude of the place and on the date.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/026-lithospheric-plates-earthquakes-and-volcanoes": {
+			"title": "Lithospheric plates, earthquakes and volcanoes",
+			"description": "The solid outer shell of the Earth, the lithosphere, is broken into large blocks called lithospheric plates. They move slowly, a few centimeters a year. Where plates collide, move ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/028-rocks-and-minerals": {
+			"title": "Rocks and minerals",
+			"description": "A mineral is a natural substance with a fairly constant composition and its own properties. Rocks are natural combinations of minerals that build the Earth’s crust. By origin they ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/037-temperature-and-pressure-with-height": {
+			"title": "Temperature and pressure with height",
+			"description": "In the lower atmosphere, both temperature and pressure fall as height increases. On average the temperature drops by about 6 °C for each kilometer, and near the surface the pressur",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/039-air-pressure-and-wind": {
+			"title": "Air pressure and wind",
+			"description": "Wind is the movement of air from an area of higher pressure to an area of lower pressure. The greater the difference of pressure over the same distance, the stronger the wind. Pres",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/047-the-world-ocean-and-the-movement-of-its-water": {
+			"title": "The World Ocean and the movement of its water",
+			"description": "The World Ocean is the continuous body of salt water that surrounds all continents and islands. It covers about 71% of Earth’s surface and is divided into oceans, seas, bays and st",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/050-a-river-and-its-basin": {
+			"title": "A river and its basin",
+			"description": "A river is a natural stream of water that flows in a channel it has made, from its source to its mouth. The main river and all its tributaries form a river system, and the area fro",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/063-natural-zones-and-altitudinal-belts": {
+			"title": "Natural zones and altitudinal belts",
+			"description": "A natural zone is a large area with similar climate, soils, plants and animals. On plains the zones change from the equator to the poles because the amount of heat changes, and the",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/067-africa-nature": {
+			"title": "Africa: nature",
+			"description": "Africa is the second largest continent and the hottest one. The equator crosses it almost in the middle, so its climate zones and natural zones largely repeat to the north and sout",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/075-antarctica": {
+			"title": "Antarctica",
+			"description": "Antarctica is the southernmost continent, almost entirely covered by a thick ice sheet that hides mountains and plains. It is the coldest and highest continent. No state owns it: u",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/081-eurasia-nature": {
+			"title": "Eurasia: nature",
+			"description": "Eurasia is the largest continent on Earth, about 54 million square kilometers. It is washed by all four oceans, has the highest mountains and vast plains, and lies in every climate",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/091-location-and-borders-of-ukraine": {
+			"title": "Location and borders of Ukraine",
+			"description": "Ukraine lies in east-central Europe, in the temperate latitudes of the Northern Hemisphere. Its area is about 603,600 square kilometers, the largest among countries lying entirely ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/093-administrative-division-of-ukraine": {
+			"title": "Administrative division of Ukraine",
+			"description": "Ukraine consists of the Autonomous Republic of Crimea, 24 oblasts and two cities with special status: Kyiv and Sevastopol. After the 2020 reform, the territory is divided into thre",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/097-tectonics-and-relief-of-ukraine": {
+			"title": "Tectonics and relief of Ukraine",
+			"description": "Most of Ukraine lies on the ancient East European Platform, so plains prevail: they cover about 95% of the territory. In the west and south there are young fold structures with the",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/103-climate-of-ukraine": {
+			"title": "Climate of Ukraine",
+			"description": "The climate of Ukraine is mostly temperate continental: warm summers and relatively cold winters, while the Southern Coast of Crimea has features of a subtropical climate. It is sh",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/108-rivers-of-ukraine": {
+			"title": "Rivers of Ukraine",
+			"description": "Most rivers of Ukraine flow south to the Black Sea and the Sea of Azov, and only a few belong to the Baltic basin. The largest are the Dnipro, the Dniester, the Southern Buh, the S",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/117-natural-zones-of-ukraine": {
+			"title": "Natural zones of Ukraine",
+			"description": "On the plains of Ukraine natural zones replace one another mostly from north to south: mixed forests, broad-leaved forests, forest-steppe and steppe. As you move southeast it gets ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/126-population-size-and-natural-change": {
+			"title": "Population size and natural change",
+			"description": "The number of people changes because of births, deaths and migration. Natural change is the difference between births and deaths, without migration. It is measured in per mille (‰)",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/129-migration": {
+			"title": "Migration",
+			"description": "Migration is the movement of people from one place to another, usually with a change of home. It can be external, across a state border, or internal, within a country. The differen",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/131-population-density-and-urbanisation": {
+			"title": "Population density and urbanisation",
+			"description": "Population density is the number of people per 1 km². Urbanisation is the growth of cities, of the share of city dwellers and the spread of urban ways of life. For example, if 500,",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/138-economic-sectors-and-development-indicators": {
+			"title": "Economic sectors and development indicators",
+			"description": "An economy is divided into three sectors. The primary sector takes products from nature, the secondary sector processes them, and the tertiary sector provides services. The level o",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/144-agriculture-factors-and-specialisation": {
+			"title": "Agriculture: factors and specialisation",
+			"description": "Agriculture consists of crop farming and livestock raising. What is grown and which animals are kept depends on nature (heat, moisture, soils, relief) and on society (people, marke",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/151-electric-power-industry": {
+			"title": "Electric power industry",
+			"description": "The electric power industry produces electricity and delivers it to users. The main sources are thermal, nuclear and hydroelectric power plants, and also wind and solar stations. W",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/165-world-regions-and-the-political-map": {
+			"title": "World regions and the political map",
+			"description": "The political map shows states and their borders. To study them, the world is divided into regions and subregions. In the United Nations classification the large regions are Africa",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/185-global-problems-and-sustainable-development": {
+			"title": "Global problems and sustainable development",
+			"description": "Global problems are problems that concern all humanity, threaten its life or development and can be solved only together. They include the ecological, food, resource, demographic p",
+			"image": "/seo/cover.jpg"
+		}
+	}
+}

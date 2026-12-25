@@ -1,0 +1,52 @@
+{
+	"n": 129,
+	"slug": "129-migration",
+	"title": {
+		"en": "Migration",
+		"ua": "Міграції населення"
+	},
+	"short": {
+		"en": "Migration is the movement of people from one place to another, usually with a change of home. It can be external, across a state border, or internal, within a country. The difference between those who arrive and those who leave is net migration. For example, if 5000 people came to a city and 3000 left, net migration is +2000.",
+		"ua": "Міграцією називають переміщення людей з однієї місцевості в іншу, зазвичай зі зміною місця проживання. Вона буває зовнішньою, через державний кордон, і внутрішньою, в межах країни. Різницю між тими, хто приїхав, і тими, хто виїхав, називають сальдо міграцій. Наприклад, якщо до міста прибуло 5000 осіб, а вибуло 3000, сальдо становить +2000."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Migration changes the size and age of the population, the labor market and the culture of places. It is one of two parts of population change, the other being births and deaths. In tasks you must tell the type of migration, its cause and calculate the balance.",
+			"rules": "People move when something pushes them out of one place and something attracts them to another. Push factors are war, unemployment, low pay, persecution or disasters. Pull factors are safety, work, higher pay, study and family. Net migration = arrivals minus departures. The migration rate = net migration : average population × 1000, in per mille. Total population growth = natural increase + net migration. In one line: T = (B − D) + (A − L), where B is births, D deaths, A arrivals and L departures. Mostly young people of working age move. So the country they leave loses workers and future parents, while the country that receives them gains both. Migrants often send money home.",
+			"method": "Emigration is leaving one’s country, immigration is entering another to live there, reemigration is return to the homeland. Repatriation is return to the homeland, often with help of the state. Refugees flee to another country from danger. Internally displaced persons flee but stay in their own country. Deportation is forced removal, such as the deportation of the Crimean Tatars in May 1944. By duration migrations are permanent, temporary or seasonal; daily trips to work or study and back are commuting (pendulum migration). The loss of educated specialists is a brain drain. From the late 19th century many Ukrainians moved to Canada, the USA and Brazil, which formed part of the Ukrainian diaspora. Legal migration follows the laws of a state, illegal migration breaks them.",
+			"example": "First ask whether a state border is crossed: external or internal. Then whether the person chose to move: voluntary or forced. Then for how long. In calculations find arrivals minus departures, keep the sign, and only then divide by the population. To get total growth, add the natural and migration parts in the same units. To explain the cause, name what pushes people out and what attracts them.",
+			"mistakes": "Task 1: a region with an average population of 800,000 had 12,000 arrivals and 16,000 departures. Find the migration rate. Net migration 12,000 − 16,000 = −4000. Rate −4000 : 800,000 × 1000 = −5 ‰. Task 2: a region of 1,500,000 people has natural change −7 ‰, 9000 immigrants and 3000 emigrants. Find total change in ‰ and in people. Net migration 6000, rate 4 ‰. Total −7 + 4 = −3 ‰, or 1,500,000 × (−3) : 1000 = −4500 people. Try it: 200,000 people, natural change 2 ‰, net migration −600; find total change in ‰. (Answer: −1 ‰.)",
+			"practice": "A short holiday or a tourist trip is not migration. Do not add arrivals and departures to get the balance: that sum shows only the volume of movement. A refugee crosses a state border, an internally displaced person does not. Positive net migration can hide natural decrease, and the population may still shrink. Data on migration are often incomplete, especially for illegal migrants.",
+			"related": "Population size and natural change (#126); Population density and urbanisation (#131); Global problems and sustainable development (#185)"
+		},
+		"ua": {
+			"idea": "Міграції змінюють кількість і віковий склад населення, ринок праці та культуру територій. Це одна з двох складових зміни кількості населення, а інша складова пов’язана з народженнями та смертями. У завданнях треба визначити вид міграції, її причину й обчислити сальдо.",
+			"rules": "Люди переїжджають, коли щось виштовхує їх з одного місця й щось приваблює в іншому. Виштовхують війна, безробіття, низька оплата праці, переслідування чи стихійні лиха. Приваблюють безпека, робота, вищий заробіток, навчання та родина. Сальдо міграцій = кількість прибулих мінус кількість вибулих. Коефіцієнт міграційного приросту = сальдо : середня кількість населення × 1000, у проміле. Загальний приріст = природний приріст + міграційний приріст. Одним рядком: З = (Н − С) + (П − В), де Н є народженими, С померлими, П прибулими, В вибулими. Переїжджають переважно молоді люди працездатного віку. Тому країна виїзду втрачає працівників і майбутніх батьків, а країна прибуття отримує їх. Мігранти часто надсилають гроші додому.",
+			"method": "Еміграція є виїздом зі своєї країни, імміграція в’їздом до іншої для проживання, рееміграція поверненням на батьківщину. Репатріація є поверненням на батьківщину, часто за сприяння держави. Біженці тікають від небезпеки до іншої держави. Внутрішньо переміщені особи тікають, але залишаються у своїй країні. Депортація є примусовим виселенням, наприклад депортація кримських татар у травні 1944 року. За тривалістю міграції бувають постійними, тимчасовими та сезонними; щоденні поїздки на роботу чи навчання й назад називають маятниковими. Виїзд освічених фахівців називають відпливом умів. З кінця XIX століття багато українців переселилися до Канади, США та Бразилії, і так формувалася частина української діаспори. Легальна міграція відбувається за законами держави, нелегальна їх порушує.",
+			"example": "Спершу з’ясуйте, чи перетнуто державний кордон: міграція зовнішня чи внутрішня. Далі чи людина вирішила переїхати сама: добровільна чи вимушена. Потім на який час. В обчисленнях від прибулих відніміть вибулих, збережіть знак і лише тоді діліть на населення. Для загального приросту додайте природну й міграційну складові в однакових одиницях. Щоб пояснити причину, назвіть, що виштовхує людей і що їх приваблює.",
+			"mistakes": "Задача 1: в області із середньою кількістю населення 800 000 осіб прибуло 12 000 людей і вибуло 16 000. Знайдіть коефіцієнт міграційного приросту. Сальдо 12 000 − 16 000 = −4000. Коефіцієнт −4000 : 800 000 × 1000 = −5 ‰. Задача 2: в області з населенням 1 500 000 осіб природний приріст −7 ‰, іммігрантів 9000, емігрантів 3000. Знайдіть загальний приріст у ‰ та в людях. Сальдо 6000, коефіцієнт 4 ‰. Загальний приріст −7 + 4 = −3 ‰, тобто 1 500 000 × (−3) : 1000 = −4500 осіб. Спробуйте самі: 200 000 жителів, природний приріст 2 ‰, сальдо міграцій −600; знайдіть загальний приріст у ‰. (Відповідь: −1 ‰.)",
+			"practice": "Коротка відпустка чи туристична подорож не є міграцією. Не додавайте прибулих і вибулих, щоб знайти сальдо: така сума показує лише обсяг переміщень. Біженець перетинає державний кордон, а внутрішньо переміщена особа ні. Додатне сальдо може не покрити природного скорочення, і населення все одно зменшуватиметься. Дані про міграції часто неповні, особливо щодо нелегальних мігрантів.",
+			"related": "Кількість населення та його природний рух (#126); Густота населення та урбанізація (#131); Глобальні проблеми людства та сталий розвиток (#185)"
+		}
+	}
+}

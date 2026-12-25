@@ -1,0 +1,170 @@
+[
+	{
+		"id": "geography-as-a-science-and-its-research",
+		"label": "Geography as a science and its research",
+		"labelUa": "Географія як наука та її дослідження",
+		"from": 1,
+		"to": 4
+	},
+	{
+		"id": "plan-and-map",
+		"label": "Plan and map",
+		"labelUa": "План і географічна карта",
+		"from": 5,
+		"to": 16
+	},
+	{
+		"id": "earth-as-a-planet-and-time",
+		"label": "Earth as a planet and time",
+		"labelUa": "Земля як планета та відлік часу",
+		"from": 17,
+		"to": 24
+	},
+	{
+		"id": "lithosphere-and-relief",
+		"label": "Lithosphere and relief",
+		"labelUa": "Літосфера та рельєф",
+		"from": 25,
+		"to": 34
+	},
+	{
+		"id": "atmosphere-and-climate",
+		"label": "Atmosphere and climate",
+		"labelUa": "Атмосфера та клімат",
+		"from": 35,
+		"to": 46
+	},
+	{
+		"id": "hydrosphere",
+		"label": "Hydrosphere",
+		"labelUa": "Гідросфера",
+		"from": 47,
+		"to": 56
+	},
+	{
+		"id": "biosphere-soils-and-natural-complexes",
+		"label": "Biosphere, soils and natural complexes",
+		"labelUa": "Біосфера, ґрунти та природні комплекси",
+		"from": 57,
+		"to": 62
+	},
+	{
+		"id": "continents-and-oceans-general-patterns",
+		"label": "Continents and oceans: general patterns",
+		"labelUa": "Закономірності природи материків та океанів",
+		"from": 63,
+		"to": 66
+	},
+	{
+		"id": "africa-australia-south-america-antarctica",
+		"label": "Africa, Australia, South America, Antarctica",
+		"labelUa": "Африка, Австралія, Південна Америка, Антарктида",
+		"from": 67,
+		"to": 78
+	},
+	{
+		"id": "north-america-and-eurasia",
+		"label": "North America and Eurasia",
+		"labelUa": "Північна Америка та Євразія",
+		"from": 79,
+		"to": 86
+	},
+	{
+		"id": "oceans",
+		"label": "Oceans",
+		"labelUa": "Океани",
+		"from": 87,
+		"to": 90
+	},
+	{
+		"id": "ukraine-location-territory-and-maps",
+		"label": "Ukraine: location, territory and maps",
+		"labelUa": "Україна: положення, територія та карти",
+		"from": 91,
+		"to": 96
+	},
+	{
+		"id": "ukraine-geology-relief-and-minerals",
+		"label": "Ukraine: geology, relief and minerals",
+		"labelUa": "Тектонічна будова, рельєф і корисні копалини України",
+		"from": 97,
+		"to": 102
+	},
+	{
+		"id": "climate-of-ukraine",
+		"label": "Climate of Ukraine",
+		"labelUa": "Клімат України",
+		"from": 103,
+		"to": 107
+	},
+	{
+		"id": "waters-of-ukraine",
+		"label": "Waters of Ukraine",
+		"labelUa": "Води України",
+		"from": 108,
+		"to": 113
+	},
+	{
+		"id": "ukraine-soils-living-world-and-landscapes",
+		"label": "Ukraine: soils, living world and landscapes",
+		"labelUa": "Ґрунти, органічний світ і ландшафти України",
+		"from": 114,
+		"to": 121
+	},
+	{
+		"id": "use-and-protection-of-nature",
+		"label": "Use and protection of nature",
+		"labelUa": "Природокористування та охорона природи",
+		"from": 122,
+		"to": 125
+	},
+	{
+		"id": "population",
+		"label": "Population",
+		"labelUa": "Населення України та світу",
+		"from": 126,
+		"to": 137
+	},
+	{
+		"id": "economy-basic-ideas",
+		"label": "Economy: basic ideas",
+		"labelUa": "Національна економіка та світове господарство",
+		"from": 138,
+		"to": 143
+	},
+	{
+		"id": "primary-sector",
+		"label": "Primary sector",
+		"labelUa": "Первинний сектор економіки",
+		"from": 144,
+		"to": 150
+	},
+	{
+		"id": "secondary-sector",
+		"label": "Secondary sector",
+		"labelUa": "Вторинний сектор економіки",
+		"from": 151,
+		"to": 158
+	},
+	{
+		"id": "tertiary-sector",
+		"label": "Tertiary sector",
+		"labelUa": "Третинний сектор економіки",
+		"from": 159,
+		"to": 164
+	},
+	{
+		"id": "regions-and-countries",
+		"label": "Regions and countries",
+		"labelUa": "Регіони та країни",
+		"from": 165,
+		"to": 184
+	},
+	{
+		"id": "global-problems-and-sustainable-development",
+		"label": "Global problems and sustainable development",
+		"labelUa": "Глобальні проблеми людства та сталий розвиток",
+		"from": 185,
+		"to": 192
+	}
+]

@@ -1,0 +1,52 @@
+{
+	"n": 97,
+	"slug": "097-tectonics-and-relief-of-ukraine",
+	"title": {
+		"en": "Tectonics and relief of Ukraine",
+		"ua": "Тектонічна будова та рельєф України"
+	},
+	"short": {
+		"en": "Most of Ukraine lies on the ancient East European Platform, so plains prevail: they cover about 95% of the territory. In the west and south there are young fold structures with the Carpathians and the Crimean Mountains. The link between structure and relief is often direct. For example, the Black Sea Lowland corresponds to a depression where the crust has sunk. On the shield, in contrast, uplands formed.",
+		"ua": "Більша частина України лежить на давній Східноєвропейській платформі, тому переважають рівнини: вони займають близько 95% території. На заході та півдні є молодші складчасті споруди з Карпатами й Кримськими горами. Зв’язок між будовою та рельєфом часто прямий. Наприклад, Причорноморська низовина відповідає западині, де земна кора опустилася. На щиті натомість утворилися височини."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Relief affects climate, rivers, soils, farming, construction and roads. Knowing the tectonic structures, you can explain why mountains are in some places and lowlands or uplands in others.",
+			"rules": "Tectonic structures are large blocks of the Earth's crust with their own history. A platform is a stable area with an old folded basement covered by sedimentary rocks. Where the basement comes to the surface or lies close to it, a shield is formed. Where it has sunk deeply, depressions fill with sediments. Fold belts are mobile zones where rocks were crumpled into folds and raised. Outer forces, such as water, wind and ancient glaciers, then reshape the surface. The present surface results from the joint action of internal forces, which raise and lower blocks of the crust, and external ones, which break down and carry rocks. Slow recent uplift and subsidence still go on.",
+			"method": "The Ukrainian Shield stretches from the north-west to the Sea of Azov, and its crystalline rocks are among the oldest in Europe. On it lie the Dnipro and Azov uplands. The Dnipro-Donets depression corresponds to the Dnipro Lowland, the Black Sea depression to the Black Sea Lowland. In the east is the Donets folded structure with the Donets Ridge. In the west are the Volyn and Podillia uplands. In the south is the young Scythian Platform. The Carpathians and Crimean Mountains belong to the Mediterranean belt. The highest peak of Ukraine is Hoverla, 2061 m, in the Crimean Mountains it is Roman-Kosh, 1545 m. The highest point of the plains is Mount Berda, 515 m, on the Khotyn Upland. The average height of Ukraine is about 175 m. In Podillia there are the Tovtry: a ridge formed from the reefs of an ancient sea. Transcarpathia has the Transcarpathian Lowland, and the flat treeless tops of the Crimean Mountains are called yailas. There are mud volcanoes on the Kerch Peninsula.",
+			"example": "For a \"structure and landform\" task, move in pairs: shield with uplands, depression with lowland, fold belt with mountains. Then check the position: the Dnipro Lowland is left of the Dnipro in the middle course, the Black Sea Lowland is along the Black and Azov Seas, the Polissia Lowland is in the north. Remember that relief does not always repeat the structure: the Donets Ridge is an eroded ancient fold area, now an upland, not high mountains. Lowlands are plains up to 200 m above sea level, and uplands are those higher than 200 m. This helps you check an answer by the name of the landform.",
+			"mistakes": "Task: which landform corresponds to the Dnipro-Donets depression: the Azov Upland, the Dnipro Lowland or the Crimean Mountains? Solution: a depression is a sunken area filled with sediments, so the surface above it is usually low. The Azov Upland lies on the shield, and the Crimean Mountains belong to a fold belt. So the answer is the Dnipro Lowland. Try it: which structure underlies the Azov Upland? (Answer: the Ukrainian Shield.)",
+			"practice": "Ancient glaciation left sands and moraines in the north and along the Dnipro; karst is common in Podillia and Crimea, and ravines on uplands. Earthquakes occur mostly in the south-west and in Crimea. Textbooks may describe the age of folding of the Crimean Mountains differently. Common mistakes: confusing the Dnipro Upland with the Dnipro Lowland (the upland is mainly on the right bank, the lowland on the left); naming Roman-Kosh as the highest peak of Ukraine; thinking that the Ukrainian Shield is a mountain range.",
+			"related": "Lithospheric plates, earthquakes and volcanoes (#26); Rocks and minerals (#28); Climate of Ukraine (#103); Rivers of Ukraine (#108)"
+		},
+		"ua": {
+			"idea": "Рельєф впливає на клімат, річки, ґрунти, землеробство, будівництво та дороги. Знаючи тектонічні структури, ви зможете пояснити, чому в одних місцях гори, а в інших низовини чи височини.",
+			"rules": "Тектонічні структури це великі ділянки земної кори з власною історією. Платформа є стійкою ділянкою з давнім складчастим фундаментом, вкритим осадовими породами. Там, де фундамент виходить на поверхню або залягає близько, утворюється щит. Там, де він глибоко опущений, западини заповнюються осадами. Складчасті пояси є рухливими зонами, де породи зім’яті в складки та підняті. Потім поверхню змінюють зовнішні сили: вода, вітер і давні льодовики. Сучасний вигляд поверхні є наслідком спільної дії внутрішніх сил, що піднімають і опускають ділянки кори, та зовнішніх, що руйнують і переносять породи. Повільні новітні підняття та опускання тривають і нині.",
+			"method": "Український щит простягається з північного заходу до Азовського моря, а його кристалічні породи належать до найдавніших у Європі. На ньому лежать Придніпровська та Приазовська височини. Дніпровсько-Донецькій западині відповідає Придніпровська низовина, Причорноморській западині Причорноморська низовина. На сході є Донецька складчаста споруда з Донецьким кряжем. На заході Волинська та Подільська височини. На півдні лежить молода Скіфська платформа. Карпати та Кримські гори належать до Середземноморського поясу. Найвища вершина України: Говерла, 2061 м, у Кримських горах: Роман-Кош, 1545 м. Найвища точка рівнинної частини: гора Берда, 515 м, на Хотинській височині. Середня висота України близько 175 м. На Поділлі є Товтри: пасмо, що утворилося з рифів давнього моря. У Закарпатті лежить Закарпатська низовина, а плоскі безлісі вершини Кримських гір називають яйлами. На Керченському півострові є грязьові вулкани.",
+			"example": "У завданні «структура та форма рельєфу» шукайте пари: щит і височини, западина і низовина, складчастий пояс і гори. Потім перевірте положення: Придніпровська низовина лежить на лівобережжі середньої течії Дніпра, Причорноморська вздовж Чорного й Азовського морів, Поліська на півночі. Пам’ятайте, що рельєф не завжди повторює будову: Донецький кряж це зруйнована давня складчаста область, тепер височина, а не високі гори. Низовинами називають рівнини висотою до 200 м над рівнем моря, а височинами ті, що вищі за 200 м. Це допомагає перевірити відповідь за назвою форми рельєфу.",
+			"mistakes": "Завдання: яка форма рельєфу відповідає Дніпровсько-Донецькій западині: Приазовська височина, Придніпровська низовина чи Кримські гори? Розв’язання: западина це опущена ділянка, заповнена осадами, тому поверхня над нею зазвичай низька. Приазовська височина лежить на щиті, а Кримські гори належать до складчастого поясу. Отже, відповідь: Придніпровська низовина. Спробуйте самі: яка структура лежить в основі Приазовської височини? (Відповідь: Український щит.)",
+			"practice": "Давнє зледеніння залишило піски та морени на півночі й уздовж Дніпра; карст поширений на Поділлі та в Криму, а яри на височинах. Землетруси бувають переважно на південному заході та в Криму. Підручники можуть по-різному описувати вік складчастості Кримських гір. Типові помилки: плутати Придніпровську височину з Придніпровською низовиною (височина переважно на правобережжі, низовина на лівобережжі); називати Роман-Кош найвищою вершиною України; вважати Український щит гірським хребтом.",
+			"related": "Літосферні плити, землетруси та вулкани (#26); Гірські породи та мінерали (#28); Клімат України (#103); Річки України (#108)"
+		}
+	}
+}
