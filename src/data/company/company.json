@@ -1,74 +1,74 @@
 {
 	"_id": "",
-	"logo": "/logo.svg",
-	"name": "Geography",
-	"title": "Geography | Learn it, practise it, prove it",
-	"description": "30 Geography theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+	"logo": "/logo.png",
+	"name": "Географія",
+	"title": "Географія | Вивчайте й практикуйтеся",
+	"description": "Географія для школярів України: 30 уроків українською та англійською, з поясненнями, прикладами й вправами.",
 	"siteUrl": "https://geography.webart.work",
-	"image": "https://geography.webart.work/logo.svg",
+	"image": "https://geography.webart.work/logo.png",
 	"defaultSeo": {
-		"title": "Geography | Learn it, practise it, prove it",
-		"description": "30 Geography theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+		"title": "Географія | Вивчайте й практикуйтеся",
+		"description": "Географія для школярів України: 30 уроків українською та англійською, з поясненнями, прикладами й вправами.",
 		"image": "/seo/cover.jpg"
 	},
 	"pageSeo": {
 		"/": {
-			"title": "Geography | Learn it, practise it, prove it",
-			"description": "30 Geography theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+			"title": "Географія | Вивчайте й практикуйтеся",
+			"description": "Географія для школярів України: 30 уроків українською та англійською, з поясненнями, прикладами й вправами.",
 			"image": "/seo/cover.jpg"
 		},
 		"/theory": {
-			"title": "Geography theories",
-			"description": "Explore all 30 Geography theories across 24 topics, short and detailed.",
-			"image": "/seo/cover.jpg"
+			"title": "Теорії з географії",
+			"description": "30 уроків із 24 тем географії. Читайте короткі й докладні пояснення.",
+			"image": "/seo/theory.jpg"
 		},
 		"/theory/print/short": {
-			"title": "Print short Geography theories",
+			"title": "Короткі теорії з географії",
 			"robots": "noindex, nofollow"
 		},
 		"/theory/print/full": {
-			"title": "Print full Geography theories",
+			"title": "Повні теорії з географії",
 			"robots": "noindex, nofollow"
 		},
 		"/practice": {
-			"title": "Geography practice",
-			"description": "Geography questions on every lesson, checked instantly, with a rating that follows your progress.",
-			"image": "/seo/cover.jpg"
+			"title": "Практика з географії",
+			"description": "Відповідайте на запитання до уроків з географії, одразу перевіряйте відповіді й стежте за своїм рейтингом.",
+			"image": "/seo/practice.jpg"
 		},
 		"/climb": {
-			"title": "Geography climb",
-			"description": "Geography questions matched to your rank: answer one and you climb, miss one and you drop.",
-			"image": "/seo/cover.jpg"
+			"title": "Сходження",
+			"description": "Розв’язуйте завдання з географії, підібрані за вашим рівнем. Правильні відповіді підвищують рейтинг.",
+			"image": "/seo/climb.jpg"
 		},
 		"/world": {
-			"title": "Geography World",
-			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
-			"image": "/seo/cover.jpg"
+			"title": "Світ географії",
+			"description": "Досліджуйте віртуальну залу географії, читайте уроки в тематичних кімнатах і розв’язуйте завдання за столами.",
+			"image": "/seo/world.jpg"
 		},
 		"/privacy": {
-			"title": "Privacy policy",
-			"description": "How Geography handles account information and study progress.",
-			"image": "/seo/cover.jpg"
+			"title": "Політика конфіденційності",
+			"description": "Як застосунок «Географія» обробляє дані облікового запису й зберігає поступ у навчанні.",
+			"image": "/seo/privacy.jpg"
 		},
 		"/support": {
-			"title": "Support",
-			"description": "Contact the Geography learning platform team.",
-			"image": "/seo/cover.jpg"
+			"title": "Підтримка",
+			"description": "Зверніться до команди застосунку «Географія» із запитанням або повідомте про проблему.",
+			"image": "/seo/support.jpg"
 		},
 		"/licenses": {
-			"title": "Licenses and credits",
-			"description": "Software licenses and credits for Geography.",
-			"image": "/seo/cover.jpg"
+			"title": "Ліцензії та подяки",
+			"description": "Ліцензії на програмне забезпечення й подяки проєктам, на яких побудовано застосунок «Географія».",
+			"image": "/seo/licenses.jpg"
 		},
 		"/sign-in": {
-			"title": "Sign in",
+			"title": "Увійти",
 			"robots": "noindex, nofollow",
-			"image": "/seo/cover.jpg"
+			"image": "/seo/sign-in.jpg"
 		},
 		"/profile": {
-			"title": "Your Geography profile",
+			"title": "Ваш профіль",
 			"robots": "noindex, nofollow",
-			"image": "/seo/cover.jpg"
+			"image": "/seo/profile.jpg"
 		},
 		"/theory/005-scale-and-measuring-distances": {
 			"title": "Scale and measuring distances",
